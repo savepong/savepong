@@ -1,32 +1,61 @@
-# 👋 Hello, I'm Save!  
-- Ex-President of [Thai Programmer Association](https://thaiprogrammer.org) 
-- Co-founder and CTO at [Code Passion](https://codepassion.co).
-- อนุกรรมการกำกับสำหนักงานส่งเสริมเศรษฐกิจดิจิทัล ด้านยุทธศาสตร์และส่งเสริมเศรษฐกิจดิจิทัล
-- คณะทำงานพัฒนาเขตเชิงพื้นที่เขตพระนคร กรุงเทพมหานคร
-- คณะกรรมการอำนวยการโครงการ Cyber Scout Thailand (ลูกเสือไซเบอร์จิตอาสา)
-- (ว่าที่) คณะทำงานมาตรฐานเว็บไซต์ไทย สภาดิจิทัล
+# 👋 Hi, I'm Save — Pongsiri Pisutakarathada
 
-[![GitHub](https://img.shields.io/badge/GitHub-%40savepong-239a3b.svg)](https://github.com/savepong)
-[![LinkedIn](https://img.shields.io/badge/Linked-in-0c66c3.svg)](https://www.linkedin.com/in/savepong/)
-[![X](https://img.shields.io/badge/X-%40savepong-222222.svg)](https://x.com/savepong)
+**CTO & Co-founder of [Code Passion](https://codepassion.co).** I lead engineers, build AI-native products, and help shape how Thailand writes software. Based in Bangkok 🇹🇭
 
-> *"Empowering programmers to build the future and saving the world before bedtime!"*  
+[![Website](https://img.shields.io/badge/savepong.co-111111?style=flat&logo=safari&logoColor=white)](https://savepong.co)
+[![Blog](https://img.shields.io/badge/Blog-111111?style=flat&logo=readdotcv&logoColor=white)](https://savepong.co/blog)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%40savepong-0c66c3?style=flat)](https://www.linkedin.com/in/savepong/)
+[![X](https://img.shields.io/badge/X-%40savepong-222222?style=flat)](https://x.com/savepong)
 
-## Skills  
-<p align=center>
+> *"Empowering programmers to build the future and saving the world before bedtime!"*
+
+## Now
+
+- 🚀 **CTO & Co-founder**, [Code Passion](https://codepassion.co) (2020 – now)
+- 🤝 **Committee Member**, [Thai Programmer Association](https://thaiprogrammer.org), former President (Oct 2023 – Mar 2026): led a 200k+ developer community, an MOU with Alibaba Cloud, National Coding Day and AI symposiums
+- 🏛️ Subcommittee overseeing **depa**: strategy and digital economy promotion
+- 🛡️ Steering committee, **Cyber Scout Thailand**
+- 🏙️ Phra Nakhon District working group, **Bangkok Metropolitan Administration**
+- 🌐 Thai Website Standards working group, **Digital Council of Thailand**
+
+**Before:** Lead Software Engineer at **London Stock Exchange Group** (2021 – 2024), leading 20 engineers and architecting Refinitiv data integration with Microsoft 365 and Google Workspace · Refinitiv · Course Square · CTO & Co-founder at Ideagital · 20 years shipping software.
+
+## Building
+
+- **WorkEngine**: AI-assisted operations platform and the starter for C9N projects
+- **c9n CLI & Skills**: team conventions packaged as AI agent Skills, plus a CLI for guarded, tag-based deployments
+- **MemberConnex**: membership platform for associations on LINE LIFF
+- **[Sek Web](https://sekweb.site)**: AI website builder
+- **Thai Survive**: donation and crisis-management platform for COVID-19 patients and flood victims
+
+## Stack
+
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,apple,astro,aws,bash,bun,cloudflare,codepen,docker,elysia,express,firebase,flutter,gatsby,gcp,git,github,githubactions,gitlab,grafana,jenkins,jest,jquery,js,laravel,linux,lit,materialui,md,mongodb,mysql,nestjs,netlify,nextjs,nginx,nodejs,notion,npm,nuxtjs,obsidian,php,pnpm,postgres,postman,py,react,redis,regex,stackoverflow,supabase,svelte,tailwind,ts,vercel,vim,vite,vitest,vscode,vue,vuetify,wordpress,yarn" />
+    <img src="https://skillicons.dev/icons?i=ts,bun,nextjs,react,astro,elysia,supabase,postgres,firebase,tailwind,cloudflare,vercel,docker,aws,githubactions&perline=15" />
   </a>
 </p>
-Team Leader, Project Management, Community Building and Worklife Coaching
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agent%20Skills-111111?style=flat" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-111111?style=flat&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINE%20LIFF-06C755?style=flat&logo=line&logoColor=white" />
+  <img src="https://img.shields.io/badge/Alibaba%20Cloud-FF6A00?style=flat&logo=alibabacloud&logoColor=white" />
+</p>
+
+Also: engineering leadership, project management, community building and work-life coaching.
 
 ## Public Speaking
 
-* [Thailand Developer Trends 2023](https://www.youtube.com/watch?v=8z7vxFGR8JM) @ GitHub Universe After Party, Bangkok, Thailand
-* [Building the Digital Future : Next-generation Software Development & Cyber Security](https://www.facebook.com/gosoftCPALL/videos/2378425449159099/) @ Gosoft, Bangkok, Thailand
+Speaker at Microsoft Build and Google I/O community events, plus:
+
+* [Thailand Developer Trends 2023](https://www.youtube.com/watch?v=8z7vxFGR8JM) @ GitHub Universe After Party, Bangkok
+* [Building the Digital Future: Next-generation Software Development & Cyber Security](https://www.facebook.com/gosoftCPALL/videos/2378425449159099/) @ Gosoft, Bangkok
 * [โอกาส จากการ Reskill & Upskill](https://www.facebook.com/ThaiProgrammerSociety/videos/1512297882918033) @ Digital Skill Live, Facebook Live
 * [ประสบการณ์การทำงานจุดเริ่มต้นหลังจากเรียนจบ เข้าสู่วงการสมาคมโปรแกรมเมอร์ไทย](https://www.youtube.com/watch?v=ThccXGKhqXE) @ ชวนกันมานั่งคุย BY BUSIT, YouTube Live
-* [คำแนะนำถึงคนที่อยากประสบความสำเร็จ ในอาชีพโปรแกรมเมอร์](https://www.facebook.com/watch/?v=8763738560390441) @ LearnCloud, Bangkok, Thailand
+* [คำแนะนำถึงคนที่อยากประสบความสำเร็จ ในอาชีพโปรแกรมเมอร์](https://www.facebook.com/watch/?v=8763738560390441) @ LearnCloud, Bangkok
 
 ## Socials
 
