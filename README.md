@@ -51,6 +51,7 @@ Also: engineering leadership, project management, community building and work-li
 
 Speaker at Microsoft Build and Google I/O community events, plus:
 
+* [AI-DLC: The Road to Production](https://artifact.c9n.co/ai-dlc/slides): how to ship AI-written code safely (slides + Thai explainer video)
 * [Thailand Developer Trends 2023](https://www.youtube.com/watch?v=8z7vxFGR8JM) @ GitHub Universe After Party, Bangkok
 * [Building the Digital Future: Next-generation Software Development & Cyber Security](https://www.facebook.com/gosoftCPALL/videos/2378425449159099/) @ Gosoft, Bangkok
 * [โอกาส จากการ Reskill & Upskill](https://www.facebook.com/ThaiProgrammerSociety/videos/1512297882918033) @ Digital Skill Live, Facebook Live
