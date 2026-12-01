@@ -49,14 +49,19 @@ Also: engineering leadership, project management, community building and work-li
 
 ## Public Speaking
 
-Speaker at Microsoft Build and Google I/O community events, plus:
-
-* [AI-DLC: The Road to Production](https://artifact.c9n.co/ai-dlc/slides): how to ship AI-written code safely (slides + Thai explainer video)
+* [AI-DLC: The Road to Production](https://artifact.c9n.co/ai-dlc/slides) (จาก AI Coding สู่ซอฟต์แวร์ระดับ Production) @ AI for Developers Conference, BITEC Buri, Nov 2026
+* สมการใหม่ของคนทำงาน ในวันที่ AI เปลี่ยนโรงงาน (panel) @ Industrial AI Developer Summit, Manufacturing Expo 2026, BITEC, Jun 2026
+* AI Agent & Workflow Automation with OpenClaw (workshop) @ Faculty of Engineering, Kasetsart University, May 2026
+* Career Blueprint: ทักษะแบบไหนที่สถานประกอบการมองหา? (panel) @ SBAC Saphanmai
+* Navigating Your Career Path: Success Through Smart Planning @ LearnCloud Education Forum 2024
 * [Thailand Developer Trends 2023](https://www.youtube.com/watch?v=8z7vxFGR8JM) @ GitHub Universe After Party, Bangkok
 * [Building the Digital Future: Next-generation Software Development & Cyber Security](https://www.facebook.com/gosoftCPALL/videos/2378425449159099/) @ Gosoft, Bangkok
 * [โอกาส จากการ Reskill & Upskill](https://www.facebook.com/ThaiProgrammerSociety/videos/1512297882918033) @ Digital Skill Live, Facebook Live
 * [ประสบการณ์การทำงานจุดเริ่มต้นหลังจากเรียนจบ เข้าสู่วงการสมาคมโปรแกรมเมอร์ไทย](https://www.youtube.com/watch?v=ThccXGKhqXE) @ ชวนกันมานั่งคุย BY BUSIT, YouTube Live
 * [คำแนะนำถึงคนที่อยากประสบความสำเร็จ ในอาชีพโปรแกรมเมอร์](https://www.facebook.com/watch/?v=8763738560390441) @ LearnCloud, Bangkok
+* Speaker at Microsoft Build and Google I/O community events
+
+More talks and posters at [savepong.co/#talks](https://savepong.co/#talks).
 
 ## Socials
 
